@@ -1,0 +1,16 @@
+{
+  "webs": [
+    {
+      "ruta": "main",
+      "file": "pages/main.html"
+    },
+    {
+      "ruta": "nosotros",
+      "file": "pages/nosotros.html"
+    },
+    {
+      "ruta": "nuevo",
+      "file": "pages/nuevo.html"
+    }
+  ]
+}

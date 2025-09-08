@@ -1,0 +1,28 @@
+<section>
+<h1 class="mb-4">{{pageTitle}}</h1>
+
+<form id="page-form" class="mb-4">
+  <div class="mb-3">
+    <label for="slug" class="form-label">Ruta (slug)</label>
+    <input id="slug" name="ruta" type="text" class="form-control" placeholder="ej: nosotros" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="html" class="form-label">HTML</label>
+    <textarea id="html" name="texto" rows="6" class="form-control" placeholder="<h1>Título</h1><p>Contenido...</p>"></textarea>
+  </div>
+
+  <div class="d-flex gap-2">
+    <button type="submit" id="saveBtn" class="btn btn-primary">Guardar</button>
+    <button type="button" id="resetBtn" class="btn btn-secondary">Limpiar</button>
+  </div>
+</form>
+
+<hr />
+
+<h2 class="mb-3">Páginas</h2>
+<ul id="pages-list" class="list-group"></ul>
+    </section>
+</section>
+<script src="/js/mycomponenteweb.js"></script>
+<script src="/js/admin-ui.js"></script>
